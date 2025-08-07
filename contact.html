@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アンケート</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section class="survey">
+    <div class="container">
+      <h2>アンケートにご協力ください</h2>
+      <form id="survey-form" onsubmit="handleSubmit(event)">
+        <div class="form-item">
+          <label>年齢</label>
+          <input type="number" name="age" placeholder="例：25">
+        </div>
+
+        <div class="form-item">
+          <label>性別</label>
+          <select name="gender">
+            <option value="">選択してください</option>
+            <option value="男性">男性</option>
+            <option value="女性">女性</option>
+            <option value="その他">その他</option>
+          </select>
+        </div>
+
+        <div class="form-item">
+          <label>大会への関心度</label>
+          <input type="range" name="interest" min="1" max="10">
+        </div>
+
+        <div class="form-item">
+          <label>ご意見・ご感想</label>
+          <textarea name="feedback" rows="5" placeholder="自由にご記入ください"></textarea>
+        </div>
+
+        <div class="form-item">
+          <button type="submit">送信する</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault(); 
+      window.location.href = "thankyou.html"; 
+    }
+  </script>
+</body>
+</html>
